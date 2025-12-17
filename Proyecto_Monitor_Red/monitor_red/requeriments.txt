@@ -1,0 +1,40 @@
+# Network Monitor Pro - Dependencias
+# ===================================
+
+# Interfaz de usuario moderna
+customtkinter>=5.2.0
+
+# Escaneo de red y paquetes
+scapy>=2.4.5
+
+# Utilidades del sistema
+psutil>=5.9.0
+
+# Manipulación de fechas y horas
+python-dateutil>=2.8.2
+
+# Operaciones de red (generalmente incluida en Python)
+# socket
+# threading
+# subprocess
+
+# Para exportación de datos
+# csv (incluido en Python)
+# json (incluido en Python)
+
+# Para interfaz de tablas
+# tkinter (incluido en Python)
+
+# ===================================
+# Instalación:
+# pip install -r requirements.txt
+#
+# O instalar manualmente:
+# pip install customtkinter scapy psutil python-dateutil
+# ===================================
+
+# Versiones específicas probadas:
+# customtkinter==5.2.0
+# scapy==2.4.5
+# psutil==5.9.4
+# python-dateutil==2.8.2
